@@ -43,4 +43,4 @@ A storefront for a winter clothing brand, with a snow and fog shader background,
 
 ---
 
-[Portfolio](https://itzsecretportfolio.vercel.app) · The header is drawn by [`scripts/header.py`](scripts/header.py)
+[Portfolio](https://itzsecretportfolio.vercel.app)

@@ -77,7 +77,7 @@ def build() -> str:
   <rect width="{W}" height="{H}" rx="16" fill="url(#fade)"/>
   <rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="16" fill="none" stroke="#1c2430"/>
 
-  <text x="64" y="92" font-size="15" fill="#5b6b7d">// low-level &amp; systems</text>
+  <text x="64" y="92" font-size="15" fill="#5b6b7d">low-level &amp; systems</text>
   <text x="64" y="156" font-size="62" font-weight="700" fill="#e6edf3">its_Secret<tspan class="cursor" fill="{ACCENT}" font-weight="400">_</tspan></text>
   <text x="64" y="200" font-size="18" fill="#a9b8c6">C · C++ · Rust · x86-64 · emulators · reversing</text>
   <text x="64" y="230" font-size="16" fill="#6b7b8c">and full-stack web when the project needs it</text>
