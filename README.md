@@ -18,9 +18,6 @@ A weather dashboard for an ESP32 with a 3.5" 480×320 screen. Live Open-Meteo da
 **[price-glitch](https://github.com/itzSecretProject/price-glitch)** · TypeScript, Next.js\
 Hunts pricing mistakes across six Amazon marketplaces. It scores each listing against its list price and a trimmed market median, runs on its own scraper and keeps watching in the background.
 
-**[SmileAtelier](https://github.com/itzSecretProject/SmileAtelier)** · React, Tailwind, Framer Motion\
-A dental clinic site built to sell as a product: online booking with family accounts, an admin dashboard and four languages.
-
 **[al-nour-islamic-app](https://github.com/itzSecretProject/al-nour-islamic-app)** · TypeScript, PWA\
 Prayer times calculated on the device, a Quran reader, a Qibla compass and a push notification for each prayer. It keeps working offline once installed.
 
